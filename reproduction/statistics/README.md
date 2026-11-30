@@ -7,10 +7,9 @@ Windows with Python 3.13.5. All statistical inputs and outputs together
 occupy less than 0.5 MB in this directory.
 
 `table_paired_summary.tex` contains the success rates and mean normalized
-capped counts in Table 1, grouped by target. Each of the 2940 instance–start
-pairs has equal weight. Unsuccessful runs receive the full budget
-`500(n+1)`. The statistics describe the benchmark configurations used in
-method development.
+capped counts in Table 1, grouped by target. All 2940 instance–start pairs
+from the 147 selected instances have equal weight. Unsuccessful runs receive
+the full budget `500(n+1)`.
 
 | Files | Contents |
 |---|---|

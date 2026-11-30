@@ -3,8 +3,8 @@
   "software": "0.1.0rc3",
   "files": {
     "README.md": {
-      "bytes": 1833,
-      "sha256": "91d4f1f1fd2dd133a96cbbeccf1ac23062a20f589923fa9c5c3966a7bef1f844"
+      "bytes": 1743,
+      "sha256": "d85510afa45f45c7fb10e1028968f940ca33c0f78197c92de9d82a313d25715b"
     },
     "data/README.md": {
       "bytes": 2912,
@@ -195,8 +195,8 @@
       "sha256": "fae78be3fab8aaa7ff08d95421db714e282629a0894c59827c65ad55778f17fd"
     },
     "documentation/docs/experiments.md": {
-      "bytes": 11617,
-      "sha256": "bd934c6853526899b108d471c25314472308759fc93081fb617cf648c2444c9d"
+      "bytes": 11513,
+      "sha256": "6057637a7d8a595171906e7795448c55660cdba4b8c42eb9492512b095712c68"
     },
     "documentation/docs/implementation.md": {
       "bytes": 14861,
@@ -255,8 +255,8 @@
       "sha256": "eba3001f346649a9e41d9ac1d56101abbae10aefecdad3be9530f4c9cd9269b3"
     },
     "statistics/README.md": {
-      "bytes": 1700,
-      "sha256": "f24ba5a622ba8271407197068f4f33c4f113437ca2bcd64923441e1bb2c18261"
+      "bytes": 1643,
+      "sha256": "5e621fab78bf362eb8b2348ba644b56192d816068508817c31900279e5354943"
     },
     "statistics/analysis.md": {
       "bytes": 5173,
@@ -327,5 +327,5 @@
       "sha256": "09e54d29676c1e0e79d7cbc34a8b2ba0fb5233e0aa41bd9220c1bf4101d8177e"
     }
   },
-  "total_bytes": 7666262
+  "total_bytes": 7666011
 }

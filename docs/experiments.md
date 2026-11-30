@@ -6,7 +6,8 @@ the programs for regenerating them.
 
 ## 1. Fixed comparison
 
-There are 147 instances, twenty starts per instance, and six methods: MATRO,
+We selected 147 test instances across several classes of objective functions.
+Six methods use the same twenty starts per instance. They are MATRO,
 full-interpolation NEWUOA, NEWUOA with `2*n+1` points, unconstrained COBYQA,
 Nelder–Mead, and CMA-ES. The 2940 paired tasks produce 17640 runs. All twenty
 starts of every instance enter every profile. The collection contains
@@ -14,10 +15,6 @@ starts of every instance enter every profile. The collection contains
 S2MPJ. Dimensions 2 through 12 have counts
 `46, 22, 15, 4, 17, 7, 18, 2, 6, 1, 9`, respectively. Moré–Wild identifiers retain
 the collection's distinct dimensions and author starting scales.
-
-Observed MATRO and full NEWUOA performance informed the development of the
-benchmark settings. The reported comparisons describe performance on these 147
-configurations.
 
 ### Coordinates and paired starts
 

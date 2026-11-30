@@ -4,9 +4,8 @@ These materials reproduce Tables 1 and 2 and the eight figure PDFs in v15.6 of
 *Metric-Aware Trust Regions for Derivative-Free Optimization with Full
 Quadratic Interpolation*, by Wei Hu, Pengcheng Xie, Ya-Xiang Yuan and Li Zhang.
 
-The development benchmark contains 147 configurations and 20 starts per
-configuration. Solver performance informed the initial configurations during
-development. The comparisons in the paper describe these 2940 tasks.
+We selected 147 test instances across several classes of objective functions.
+Twenty starts per instance give 2940 paired tasks.
 The archive includes the final inputs, the four target records for each of
 17640 runs, the data for the fixed-model example, and the plotting inputs.
 

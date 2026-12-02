@@ -156,7 +156,7 @@ def region_panel(ax, case, record, view, field):
                  fontsize=8.5, pad=5)
 
 
-def descent_panel(ax, case, records):
+def descent_panel(ax, case, records, *, matro_label_offset=(3, 6)):
     maxend = max(record["end"] for record in records)
     end = int(np.ceil(1.07 * maxend))
     tau = 1e-7
@@ -173,7 +173,8 @@ def descent_panel(ax, case, records):
             ax.scatter(hit, tau, marker="o" if method == "matro" else "s",
                        s=17, fc=color if method == "matro" else "white",
                        ec=color, lw=.8, zorder=8)
-            ax.annotate(str(hit), (hit, tau), xytext=(3, 6),
+            offset = matro_label_offset if method == "matro" else (3, 6)
+            ax.annotate(str(hit), (hit, tau), xytext=offset,
                         textcoords="offset points", fontsize=8, color=color)
     ax.set(xlim=(0, end), yscale="log", ylim=(1e-10, 2),
            xlabel="Function evaluations", ylabel="Relative gap")
@@ -212,7 +213,9 @@ def draw_trajectories():
                 ax.set_ylabel("")
                 ax.tick_params(labelleft=False)
             selected[f"{data['case']['id']}:{record['method']}"] = record["selected_states"]
-        descent_panel(fig.add_subplot(grid[1, :]), data["case"], data["records"])
+        matro_offset = (7, -7) if data["case"]["function"]["name"] == "rosenbrock" else (3, 6)
+        descent_panel(fig.add_subplot(grid[1, :]), data["case"], data["records"],
+                      matro_label_offset=matro_offset)
         pos = outer[i//2, i%2].get_position(fig)
         fig.text((pos.x0+pos.x1)/2, pos.y1+.033,
                  f"({chr(97+i)}) " + trajectory_title(data["case"]),

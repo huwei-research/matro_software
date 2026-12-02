@@ -1,10 +1,10 @@
 {
-  "manuscript": "v15.6",
+  "manuscript": "v17.2",
   "software": "0.1.0rc3",
   "files": {
     "README.md": {
-      "bytes": 1743,
-      "sha256": "d85510afa45f45c7fb10e1028968f940ca33c0f78197c92de9d82a313d25715b"
+      "bytes": 1707,
+      "sha256": "cfe8a7975b00c8ac962aba8a878f2c757d65afcaf2f8a80ec16182124e1c7702"
     },
     "data/README.md": {
       "bytes": 2912,
@@ -195,8 +195,8 @@
       "sha256": "fae78be3fab8aaa7ff08d95421db714e282629a0894c59827c65ad55778f17fd"
     },
     "documentation/docs/experiments.md": {
-      "bytes": 11513,
-      "sha256": "6057637a7d8a595171906e7795448c55660cdba4b8c42eb9492512b095712c68"
+      "bytes": 11289,
+      "sha256": "d49e2c221277e2b636a9839a12f418c18b777de93d944f4afd299c76c223f642"
     },
     "documentation/docs/implementation.md": {
       "bytes": 14861,
@@ -235,8 +235,8 @@
       "sha256": "8e91fd2fd37fb443645ceafef2129057a8e1fa25e91a80c2fcd9098c9be55f67"
     },
     "figures/redraw_figures.py": {
-      "bytes": 25137,
-      "sha256": "8b7ac583060a9ed5624b23705250e19059e7dd41a9274ab5ba5453cd121822a7"
+      "bytes": 25393,
+      "sha256": "3e16970ecd3b08864d3722b92d028b13efa7c709e2ab99c35903da224c60833e"
     },
     "figures/style/LICENSE.md": {
       "bytes": 1601,
@@ -327,5 +327,5 @@
       "sha256": "09e54d29676c1e0e79d7cbc34a8b2ba0fb5233e0aa41bd9220c1bf4101d8177e"
     }
   },
-  "total_bytes": 7666011
+  "total_bytes": 7666007
 }

@@ -1,7 +1,7 @@
 {
   "project": "matro",
   "software_version": "0.1.0rc3",
-  "manuscript": "v15.6",
+  "manuscript": "v17.2",
   "source_root": "Research/matro/software",
   "repository": "https://github.com/huwei-research/matro_software",
   "files": {
@@ -38,8 +38,8 @@
       "bytes": 2279
     },
     "docs/experiments.md": {
-      "sha256": "ed85f6a5c99371375e65a3da126d044d743a1fc02ad1095b9d931846cc3e7ef2",
-      "bytes": 11627
+      "sha256": "6bb9fa6369efc93cca0d28da138c952e1de64fef9b564663541de60107a43dbd",
+      "bytes": 11299
     },
     "docs/implementation.md": {
       "sha256": "6e08d6a1d57979700e91eebc524f1f0e046ade6d8da2a3ac079e424fd518f476",
@@ -58,8 +58,8 @@
       "bytes": 848
     },
     "reproduction/README.md": {
-      "sha256": "91d4f1f1fd2dd133a96cbbeccf1ac23062a20f589923fa9c5c3966a7bef1f844",
-      "bytes": 1833
+      "sha256": "cfe8a7975b00c8ac962aba8a878f2c757d65afcaf2f8a80ec16182124e1c7702",
+      "bytes": 1707
     },
     "reproduction/data/README.md": {
       "sha256": "f16e9f68030371d18d1a26ec9a98f20256e0429e660a2d57244c4d5a9291eb11",
@@ -250,8 +250,8 @@
       "bytes": 2316
     },
     "reproduction/documentation/docs/experiments.md": {
-      "sha256": "bd934c6853526899b108d471c25314472308759fc93081fb617cf648c2444c9d",
-      "bytes": 11617
+      "sha256": "d49e2c221277e2b636a9839a12f418c18b777de93d944f4afd299c76c223f642",
+      "bytes": 11289
     },
     "reproduction/documentation/docs/implementation.md": {
       "sha256": "6123963a19f7cbbb83cd22176bed39eb3d85eef3ea61f551f116ee8e01599da0",
@@ -290,8 +290,8 @@
       "bytes": 140
     },
     "reproduction/figures/redraw_figures.py": {
-      "sha256": "8b7ac583060a9ed5624b23705250e19059e7dd41a9274ab5ba5453cd121822a7",
-      "bytes": 25137
+      "sha256": "3e16970ecd3b08864d3722b92d028b13efa7c709e2ab99c35903da224c60833e",
+      "bytes": 25393
     },
     "reproduction/figures/style/LICENSE.md": {
       "sha256": "4d7c71ec8a09b36e5c12769bd2ebc1156040bd136eeafe752dfc00107b0e1dc4",
@@ -310,12 +310,12 @@
       "bytes": 1822
     },
     "reproduction/source_manifest.json": {
-      "sha256": "302743894ddb3574fbf35fb9b40ae5210d9aea6428f9b1f69dce3d02256b338e",
+      "sha256": "a026d27749b6c3c50c63d7e7ab544deb5013ac751d10e7e61852612739eed65f",
       "bytes": 12764
     },
     "reproduction/statistics/README.md": {
-      "sha256": "f24ba5a622ba8271407197068f4f33c4f113437ca2bcd64923441e1bb2c18261",
-      "bytes": 1700
+      "sha256": "5e621fab78bf362eb8b2348ba644b56192d816068508817c31900279e5354943",
+      "bytes": 1643
     },
     "reproduction/statistics/analysis.md": {
       "sha256": "ab1852e68945aa31ec19fdad531a64f9cf94c899f0d3c981a371a75157404edc",

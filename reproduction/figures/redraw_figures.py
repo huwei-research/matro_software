@@ -339,7 +339,7 @@ def draw_nine():
         ax.tick_params(direction='out',pad=2,labelsize=8)
         if j%3==0:ax.set_ylabel('Relative objective gap',fontsize=8.5)
         else:ax.tick_params(labelleft=False)
-        if j>=6:ax.set_xlabel('Objective evaluations',fontsize=8.5)
+        if j>=6:ax.set_xlabel('Function evaluations',fontsize=8.5)
     save(fig,'descent_nine')
     return report
 

@@ -1,7 +1,7 @@
 {
   "project": "matro",
   "software_version": "0.1.0",
-  "manuscript": "v17.4",
+  "manuscript": "v17.8",
   "source_root": "Research/matro/software",
   "repository": "https://github.com/huwei-research/matro_software",
   "files": {
@@ -38,7 +38,7 @@
       "bytes": 2279
     },
     "docs/experiments.md": {
-      "sha256": "31f44bbf548df422b327ad0779366ebb3a6300cfec88196f0eeba624b03bc2c3",
+      "sha256": "da2001870fe5456a2ac3f93c40591846e7feb87efaa1ca11b5252aa2d75b4c56",
       "bytes": 11299
     },
     "docs/implementation.md": {
@@ -58,7 +58,7 @@
       "bytes": 816
     },
     "reproduction/README.md": {
-      "sha256": "183f4cf34176d3b79f66aef022bf5de6a1742c0b16a8b87cb402495fbe1c1199",
+      "sha256": "d86d7da1b5becbf3ad83b1433f4ba23e62e05c9134140af4538b13963ed8259f",
       "bytes": 1707
     },
     "reproduction/data/README.md": {
@@ -250,7 +250,7 @@
       "bytes": 2316
     },
     "reproduction/documentation/docs/experiments.md": {
-      "sha256": "b504e0c903258fa0510e715195eefba26b71ec83ebbe1463d88b06bddbb7394f",
+      "sha256": "7025326db6766fcffbdfd55977de1c9470c7eaecf7ebbb26d23c62de4ed84856",
       "bytes": 11289
     },
     "reproduction/documentation/docs/implementation.md": {
@@ -290,8 +290,8 @@
       "bytes": 140
     },
     "reproduction/figures/redraw_figures.py": {
-      "sha256": "3e16970ecd3b08864d3722b92d028b13efa7c709e2ab99c35903da224c60833e",
-      "bytes": 25393
+      "sha256": "edce1ebce6974c9affc7b5a24877b5bb8fac2600e59fa13cc753479f216992b6",
+      "bytes": 25392
     },
     "reproduction/figures/style/LICENSE.md": {
       "sha256": "4d7c71ec8a09b36e5c12769bd2ebc1156040bd136eeafe752dfc00107b0e1dc4",
@@ -310,7 +310,7 @@
       "bytes": 1822
     },
     "reproduction/source_manifest.json": {
-      "sha256": "547222a1d0687107b4a21bdccc1e0259575606729934812a068e7ef14405617c",
+      "sha256": "19ba005241a557753172385be687b8ceee03db54bb5b432321a63d00a63a9ca7",
       "bytes": 12761
     },
     "reproduction/statistics/README.md": {

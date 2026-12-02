@@ -1,6 +1,6 @@
 # Experimental protocol and reproduction
 
-The tables and figures in manuscript v17.4 use the paired benchmark records
+The tables and figures in manuscript v17.8 use the paired benchmark records
 and plotting inputs included with the solver. The reproduction guide lists
 the programs for regenerating them.
 

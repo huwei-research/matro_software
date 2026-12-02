@@ -1,6 +1,6 @@
 # Computational materials
 
-These materials reproduce Tables 1 and 2 and the eight figure PDFs in v17.2 of
+These materials reproduce Tables 1 and 2 and the eight figure PDFs in v17.4 of
 *Metric-Aware Trust Regions for Derivative-Free Optimization with Full
 Quadratic Interpolation*, by Wei Hu, Pengcheng Xie, Ya-Xiang Yuan and Li Zhang.
 

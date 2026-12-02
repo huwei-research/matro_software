@@ -1,7 +1,7 @@
 {
   "project": "matro",
   "software_version": "0.1.0",
-  "manuscript": "v17.8",
+  "manuscript": "v17.9",
   "source_root": "Research/matro/software",
   "repository": "https://github.com/huwei-research/matro_software",
   "files": {

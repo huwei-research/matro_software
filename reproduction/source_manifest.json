@@ -1,10 +1,10 @@
 {
-  "manuscript": "v17.8",
-  "software": "0.1.0",
+  "manuscript": "v19.0",
+  "software": "0.2.0",
   "files": {
     "README.md": {
-      "bytes": 1707,
-      "sha256": "d86d7da1b5becbf3ad83b1433f4ba23e62e05c9134140af4538b13963ed8259f"
+      "bytes": 2198,
+      "sha256": "6290a5b95b3c2a9d9da966e65208ae6660e1e5e38b0083487da9b0ac670ffb6e"
     },
     "data/README.md": {
       "bytes": 2912,
@@ -195,8 +195,8 @@
       "sha256": "fae78be3fab8aaa7ff08d95421db714e282629a0894c59827c65ad55778f17fd"
     },
     "documentation/docs/experiments.md": {
-      "bytes": 11289,
-      "sha256": "7025326db6766fcffbdfd55977de1c9470c7eaecf7ebbb26d23c62de4ed84856"
+      "bytes": 11360,
+      "sha256": "512ab3d7e73186ccd4283c171c611ce6145fd8a62ade6afe8108b167953b254d"
     },
     "documentation/docs/implementation.md": {
       "bytes": 14861,
@@ -207,8 +207,8 @@
       "sha256": "f7d3705d9d595f8a3c125e02f038223ebd13a024faa6e05e70574c12a4309735"
     },
     "figures/draw_intro_and_profiles.py": {
-      "bytes": 636,
-      "sha256": "b68f7bae545ce77862c17bff21d2429ee6f69aedd564cc853f16c7e433091a7b"
+      "bytes": 773,
+      "sha256": "fa32a9710db3ddec3a4972ab26af13e84940a5f86a06c06e4ae4bd56ec388ed5"
     },
     "figures/fonts/GUST-FONT-LICENSE.TXT": {
       "bytes": 1377,
@@ -234,9 +234,13 @@
       "bytes": 140,
       "sha256": "8e91fd2fd37fb443645ceafef2129057a8e1fa25e91a80c2fcd9098c9be55f67"
     },
+    "figures/quadratic_geometry.py": {
+      "bytes": 4850,
+      "sha256": "0d1b6d771c3fd989ff6f1fa84bc30937ca6d2140344a20b4ede7c622ec8d9849"
+    },
     "figures/redraw_figures.py": {
-      "bytes": 25392,
-      "sha256": "edce1ebce6974c9affc7b5a24877b5bb8fac2600e59fa13cc753479f216992b6"
+      "bytes": 25576,
+      "sha256": "f45cdd38f16bc233df463e5312384b9d4fc61912c6bc6ed357c527b33db50442"
     },
     "figures/style/LICENSE.md": {
       "bytes": 1601,
@@ -327,5 +331,5 @@
       "sha256": "09e54d29676c1e0e79d7cbc34a8b2ba0fb5233e0aa41bd9220c1bf4101d8177e"
     }
   },
-  "total_bytes": 7666007
+  "total_bytes": 7671739
 }

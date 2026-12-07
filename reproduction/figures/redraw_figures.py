@@ -1,4 +1,4 @@
-"""Reproduce the eight MATRO manuscript figures from the supplied data."""
+"""Reproduce the nine MATRO manuscript figures from the supplied data."""
 from pathlib import Path
 import gzip
 import hashlib
@@ -12,6 +12,8 @@ from matplotlib.lines import Line2D
 from matplotlib.ticker import MaxNLocator, NullLocator, LogLocator, NullFormatter, PercentFormatter, ScalarFormatter
 from matplotlib import colors
 from matplotlib import font_manager
+
+from quadratic_geometry import draw_geometry
 
 HERE = Path(__file__).resolve().parent
 DATA = HERE.parent / "data/figure_inputs"
@@ -263,7 +265,8 @@ def draw_profiles(ylabels=None, save_figure=save):
     report = {}
     for kind in ['data','performance']:
         fig, axes = plt.subplots(2,2,figsize=(WIDTH,4.95))
-        fig.subplots_adjust(left=.115,right=.955,bottom=.11,top=.855,
+        right = .93 if kind == "performance" else .955
+        fig.subplots_adjust(left=.115,right=right,bottom=.11,top=.855,
                             wspace=.31,hspace=.40)
         method_legend(fig)
         for ax,exponent in zip(axes.flat,[3,5,7,9]):
@@ -381,7 +384,7 @@ def draw_conditioning():
                 ax.set(ylim=(0,BUDGET[ident]*1.07),ylabel='Mean evaluations to target')
                 ax.yaxis.label.set_size(8.5)
                 ax.set_yticks(np.arange(0,BUDGET[ident]+1,500))
-                ax.yaxis.set_major_formatter(lambda x,pos:f'{int(x):,}')
+                ax.yaxis.set_major_formatter("{x:.0f}")
                 ax.axhline(BUDGET[ident],color='#969B9F',lw=.8,ls=(0,(2,3)),zorder=0)
         for ax in axes[:, 1]:
             ax.set_ylabel('')
@@ -463,6 +466,7 @@ if __name__ == "__main__":
         assert hashlib.sha256(path.read_bytes()).hexdigest() == entry["sha256"]
     style()
     save(draw_intro(), "interpolation_coverage")
+    save(draw_geometry(WIDTH, COLORS["sphere"], COLORS["dynamic_full"]), "quadratic_level_set")
     report = dict(figure_width_inches=WIDTH, text_width_inches=TEXT_WIDTH,
                   paper_width_points=TEXT_WIDTH*72,
                   optimizer_evaluations=0, solver_objective_evaluations=0,

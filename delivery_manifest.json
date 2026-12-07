@@ -1,7 +1,7 @@
 {
   "project": "matro",
-  "software_version": "0.1.0",
-  "manuscript": "v17.9",
+  "software_version": "0.2.0",
+  "manuscript": "v19.0",
   "source_root": "Research/matro/software",
   "repository": "https://github.com/huwei-research/matro_software",
   "files": {
@@ -10,8 +10,8 @@
       "bytes": 86
     },
     "CITATION.cff": {
-      "sha256": "2ca492f084a16b7ab3899e116078baa0e608ae969941564cbd53aa6a5bb51035",
-      "bytes": 519
+      "sha256": "51700019a712f6a94727d07a56813acb0cb2312e1b456fdbbc77193f058d5348",
+      "bytes": 595
     },
     "LICENSE": {
       "sha256": "3f340b15d28ad552b394787ab5e045fb9bec2cc6d99b757f21b017d9f09e578a",
@@ -22,11 +22,11 @@
       "bytes": 295
     },
     "README.md": {
-      "sha256": "e96addb11523cac9d8da5f9456e696342de71a4a536e5b1a45ff6e75191d3a4c",
-      "bytes": 1340
+      "sha256": "486597ed636457944cd715868c00d1890d3be4bfa2fd84fa02e52a3e7e414c84",
+      "bytes": 1504
     },
     "SOLVER.md": {
-      "sha256": "1e4914ea594bf748adf80a01c14e6849028c9e1a0844e6c200db62c621d0a85e",
+      "sha256": "7654e014b8f2d4257930ad294853514ad9a650ac0634d2987cc00a4f5ef41aea",
       "bytes": 3023
     },
     "docs/README.md": {
@@ -38,8 +38,8 @@
       "bytes": 2279
     },
     "docs/experiments.md": {
-      "sha256": "da2001870fe5456a2ac3f93c40591846e7feb87efaa1ca11b5252aa2d75b4c56",
-      "bytes": 11299
+      "sha256": "9223a3ea7a924b017d941e598f463b7d02ca199a79b17d3bff9d45a48907b29e",
+      "bytes": 11370
     },
     "docs/implementation.md": {
       "sha256": "6e08d6a1d57979700e91eebc524f1f0e046ade6d8da2a3ac079e424fd518f476",
@@ -54,12 +54,12 @@
       "bytes": 9188
     },
     "pyproject.toml": {
-      "sha256": "fd3e60afcf6d647ca8a583520395f07d726eacc2e2664f1c8c06bb59fa0099d5",
+      "sha256": "c61c6a63267b9e052c31ddbe16eb51672f621c8d06f055ac14d3535671d3ad6d",
       "bytes": 816
     },
     "reproduction/README.md": {
-      "sha256": "d86d7da1b5becbf3ad83b1433f4ba23e62e05c9134140af4538b13963ed8259f",
-      "bytes": 1707
+      "sha256": "6290a5b95b3c2a9d9da966e65208ae6660e1e5e38b0083487da9b0ac670ffb6e",
+      "bytes": 2198
     },
     "reproduction/data/README.md": {
       "sha256": "f16e9f68030371d18d1a26ec9a98f20256e0429e660a2d57244c4d5a9291eb11",
@@ -250,8 +250,8 @@
       "bytes": 2316
     },
     "reproduction/documentation/docs/experiments.md": {
-      "sha256": "7025326db6766fcffbdfd55977de1c9470c7eaecf7ebbb26d23c62de4ed84856",
-      "bytes": 11289
+      "sha256": "512ab3d7e73186ccd4283c171c611ce6145fd8a62ade6afe8108b167953b254d",
+      "bytes": 11360
     },
     "reproduction/documentation/docs/implementation.md": {
       "sha256": "6123963a19f7cbbb83cd22176bed39eb3d85eef3ea61f551f116ee8e01599da0",
@@ -262,8 +262,8 @@
       "bytes": 1091
     },
     "reproduction/figures/draw_intro_and_profiles.py": {
-      "sha256": "b68f7bae545ce77862c17bff21d2429ee6f69aedd564cc853f16c7e433091a7b",
-      "bytes": 636
+      "sha256": "fa32a9710db3ddec3a4972ab26af13e84940a5f86a06c06e4ae4bd56ec388ed5",
+      "bytes": 773
     },
     "reproduction/figures/fonts/GUST-FONT-LICENSE.TXT": {
       "sha256": "49ea6cb9257bbee0a3979c48a774cd221550ac1c20c95549efe45fc99cc18050",
@@ -289,9 +289,13 @@
       "sha256": "8e91fd2fd37fb443645ceafef2129057a8e1fa25e91a80c2fcd9098c9be55f67",
       "bytes": 140
     },
+    "reproduction/figures/quadratic_geometry.py": {
+      "sha256": "0d1b6d771c3fd989ff6f1fa84bc30937ca6d2140344a20b4ede7c622ec8d9849",
+      "bytes": 4850
+    },
     "reproduction/figures/redraw_figures.py": {
-      "sha256": "edce1ebce6974c9affc7b5a24877b5bb8fac2600e59fa13cc753479f216992b6",
-      "bytes": 25392
+      "sha256": "f45cdd38f16bc233df463e5312384b9d4fc61912c6bc6ed357c527b33db50442",
+      "bytes": 25576
     },
     "reproduction/figures/style/LICENSE.md": {
       "sha256": "4d7c71ec8a09b36e5c12769bd2ebc1156040bd136eeafe752dfc00107b0e1dc4",
@@ -310,8 +314,8 @@
       "bytes": 1822
     },
     "reproduction/source_manifest.json": {
-      "sha256": "19ba005241a557753172385be687b8ceee03db54bb5b432321a63d00a63a9ca7",
-      "bytes": 12761
+      "sha256": "1efc639ba742752a334ae181aaa34cd01a66547e6ce669b7d847a89f6cf4f9b1",
+      "bytes": 12911
     },
     "reproduction/statistics/README.md": {
       "sha256": "5e621fab78bf362eb8b2348ba644b56192d816068508817c31900279e5354943",
@@ -386,7 +390,7 @@
       "bytes": 968
     },
     "src/matro/__init__.py": {
-      "sha256": "86118e03c85c68f84510249d15f726e00a2e973a6d94824544ef369496b10055",
+      "sha256": "471ada0a07b5c39ec1ad7953843106787e96c3cf058e215af16aebe1da1bd01c",
       "bytes": 166
     },
     "src/matro/_api.py": {

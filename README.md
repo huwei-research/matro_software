@@ -14,7 +14,7 @@ result = minimize(lambda x: (x[0]-1)**2 + 100*(x[1]-x[0]**2)**2,
 print(result.x, result.fun, result.nfev)
 ```
 
-Version 0.1.0 includes the solver and the data and scripts for reproducing the manuscript results. The installed solver is
+[Release v0.2.0](https://github.com/huwei-research/matro_software/releases/tag/v0.2.0) accompanies manuscript v19.0. The wheel installs the solver. The source distribution also includes the compact data and scripts for reproducing Tables 1–2 and Figures 1–9. The installed solver is
 `src/matro`, algorithm `matro-official-python-fullq-001`.
 
 - [API and numerical contract](SOLVER.md)

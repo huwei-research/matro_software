@@ -1,7 +1,7 @@
 # Experimental protocol and reproduction
 
-The tables and figures in manuscript v17.8 use the paired benchmark records
-and plotting inputs included with the solver. The reproduction guide lists
+The numerical experiments in manuscript v19.0 use the paired benchmark records
+and plotting inputs in the source distribution. The reproduction guide lists
 the programs for regenerating them.
 
 ## 1. Fixed comparison
@@ -220,5 +220,5 @@ displayed states, and selected indices.
 
 The [reproduction instructions](../reproduction/README.md) list the Python
 dependencies and commands. Table 1 is computed from the compact run records.
-Table 2 uses the six fixed interpolation samples. The plotting program reads
-the archived inputs to generate the eight manuscript figures.
+Table 2 uses the six fixed interpolation samples. The plotting program draws the quadratic example in Figure 2 from its defining
+matrix and radius and uses the archived inputs for the other eight figures.

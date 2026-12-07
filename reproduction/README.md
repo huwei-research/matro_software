@@ -1,6 +1,6 @@
 # Computational materials
 
-These materials reproduce Tables 1 and 2 and the eight figure PDFs in v17.8 of
+The [v0.2.0 source release](https://github.com/huwei-research/matro_software/releases/tag/v0.2.0) reproduces Tables 1–2 and Figures 1–9 in manuscript v19.0 of
 *Metric-Aware Trust Regions for Derivative-Free Optimization with Full
 Quadratic Interpolation*, by Wei Hu, Pengcheng Xie, Ya-Xiang Yuan and Li Zhang.
 
@@ -27,8 +27,19 @@ python -X utf8 figures/redraw_figures.py
 - Table 2 uses the results for the disk and the ellipse in
   `fixed_state_recheck.json`. Divide the ellipse value by the disk value
   before rounding to obtain the last column.
-- Figures 1–8 are written to `figures/`. The data and the fonts used to draw
-  them are included.
+- The nine manuscript PDFs are written to `figures/`. Figure 2 uses the stated quadratic and trust-region radius. The other figures use the supplied plot data. The plotting fonts are included.
+
+| Figure | Output PDF |
+| --- | --- |
+| 1 | interpolation_coverage.pdf |
+| 2 | quadratic_level_set.pdf |
+| 3 | data_profiles.pdf |
+| 4 | performance_profiles.pdf |
+| 5 | descent_nine.pdf |
+| 6 | anisotropy_success.pdf |
+| 7 | anisotropy_budget_linear.pdf |
+| 8 | shape_descent.pdf |
+| 9 | four_trajectories.pdf |
 
 See [data](data/README.md) for the files, [statistics](statistics/README.md)
 for the calculations, and [the experimental protocol](../docs/experiments.md)

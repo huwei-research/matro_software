@@ -1,35 +1,21 @@
 # MATRO
 
-MATRO minimizes scalar functions without derivatives using quadratic interpolation and Hessian-derived ellipsoidal trust regions.
+MATRO minimizes smooth scalar functions without derivatives, using quadratic interpolation and Hessian-derived ellipsoidal trust regions.
 
-```sh
-python -m pip install .
-python examples/rosenbrock.py
-```
+Install the [wheel](https://github.com/huwei-research/matro_software/releases/tag/v0.2.1) with `python -m pip install matro-0.2.1-py3-none-any.whl`, or run `python -m pip install .` from the source directory.
 
 ```python
 from matro import minimize
-result = minimize(lambda x: (x[0]-1)**2 + 100*(x[1]-x[0]**2)**2,
-                  [-1.2, 1.], maxfev=1500)
+
+def rosenbrock(x):
+    return (1 - x[0])**2 + 100 * (x[1] - x[0]**2)**2
+
+result = minimize(rosenbrock, [-1.2, 1.0], maxfev=1500)
 print(result.x, result.fun, result.nfev)
 ```
 
-[Release v0.2.0](https://github.com/huwei-research/matro_software/releases/tag/v0.2.0) accompanies manuscript v19.0. The wheel installs the solver. The source distribution also includes the compact data and scripts for reproducing Tables 1–2 and Figures 1–9. The installed solver is
-`src/matro`, algorithm `matro-official-python-fullq-001`.
+The [solver guide](SOLVER.md) describes options and stopping criteria. The [algorithm and implementation guide](docs/README.md) describes the metric and model updates.
 
-- [API and numerical contract](SOLVER.md)
-- [Algorithm and implementation](docs/README.md)
-- [147-instance experimental protocol](docs/experiments.md)
-- [Kernel source provenance](kernel_provenance.json)
+To reproduce Tables 1–2 and Figures 1–9, download the source distribution from the [release page](https://github.com/huwei-research/matro_software/releases/tag/v0.2.1) and follow the [reproduction guide](reproduction/README.md).
 
-Install test dependencies with `python -m pip install '.[test]'`, run
-`python -m pytest tests`, and build with `python -m build`.
-The historical `codes/` directory in earlier distributions is retained for
-historical research and is outside the installed package.
-
-The MATRO code uses the MIT license. The translated PDFO kernel and bundled
-reference sources retain BSD-3-Clause; see `src/matro/_newuoa/LICENSE.txt`.
-
-Compact data and figure reproduction: [reproduction](reproduction/README.md).
-
-Repository: https://github.com/huwei-research/matro_software
+MATRO uses the [MIT license](LICENSE). The NEWUOA translation and bundled PDFO sources use the [BSD 3-Clause license](src/matro/_newuoa/LICENSE.txt).

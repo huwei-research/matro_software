@@ -1,58 +1,21 @@
 # MATRO solver
 
-Release **0.2.0**. Install with `python -m pip install .`.
-The installed package depends only on NumPy and SciPy. It does not import the
-research workspace, download code, compile Fortran, or load PDFO.
+`matro.minimize(fun, x0)` minimizes an unconstrained scalar function from a finite starting vector of dimension at least two. MATRO uses NumPy and SciPy.
 
-```python
-import numpy as np
-from matro import minimize
+| Option | Behavior |
+| --- | --- |
+| `maxfev` | Maximum number of objective calls, including initialization and calls returning nonfinite values. Default 3000. |
+| `initial_radius`, `final_radius` | Initial and final trust-region radii. Defaults are 1 and 1e-8. The final radius sets the requested spatial resolution. |
+| `mode` | The default, `adaptive`, uses an ellipsoid derived from the model Hessian. Use `sphere` for full-interpolation NEWUOA with a Euclidean ball. |
+| `callback` | Receives a copy of the evaluation number, point and value after each completed objective call. Exceptions propagate with the original cause. |
+| `return_history` | Defaults to `True`. Set to `False` to omit the returned evaluation history and detailed metric diagnostics. The core still stores its evaluation journal during the run. |
 
-result = minimize(lambda x: (x[0]-1)**2 + 100*(x[1]-x[0]**2)**2,
-                  np.array([-1.2, 1.]), maxfev=1500)
-print(result.x, result.fun, result.nfev, result.message)
-```
+The result contains the best finite observation (`x`, `fun`), the number of objective calls (`nfev`), and the termination status and message. Internal barriers handle nonfinite or very large positive values. The evaluation history records the original observations.
 
-The fixed algorithm is `matro-official-python-fullq-001`, not the older
-`MATROMainlineSolver`/`matro-fq-v2` under `codes/`. The old programs remain as
-historical experiment implementations; installing this package does not install
-them. Current implementation uses a scalar Python translation of PDFO 2.2.0
-NEWUOA with full quadratic interpolation and coherent metric transport.
+## Arithmetic backend
 
-## Numerical contract
+`math_backend="auto"` uses the reference arithmetic on Windows x86-64 and the platform math library elsewhere. The `reference` backend requires Windows x86-64 and executable memory for a 58-byte routine implementing paired sine and cosine. Use `portable` to use the platform math library on any supported system. Floating-point trajectories can differ between backends.
 
-- Unconstrained scalar minimization, dimension >= 2, finite starting vector.
-- Every objective request counts, including interpolation initialization and
-  nonfinite values. A positive integer `maxfev` is a hard call limit.
-- `mode='sphere'` bypasses metric changes and follows full-q NEWUOA.
-- Default `initial_radius=1`, `final_radius=1e-8`; the latter is a length
-  resolution, not a gradient tolerance or optimality certificate.
-- Signed curvature is retained in the quadratic model. Only the positive
-  trust-region metric uses the absolute Hessian spectrum; settings remain fixed.
-- Native barriers replace NaN/large positive values internally; raw observations
-  remain in `history`. The returned incumbent is the best finite observation.
-- `callback` runs after every objective evaluation, not just successful steps.
-  Its data are copies. User exceptions are raised with their original cause.
-- `return_history=False` omits returned histories and detailed matrix diagnostics;
-  the current kernel still internally retains the call journal.
+## Source and tests
 
-## Arithmetic and portability
-
-`math_backend='auto'` uses the pinned FSINCOS primitive on Windows x86-64, and
-portable Python libm elsewhere. `reference` requires Windows x86-64 and executable
-memory for a documented 58-byte local CPU routine. `portable` avoids executable
-memory on every platform. The Python optimization operations are unchanged.
-Bitwise agreement with the pinned Windows reference is claimed only for the
-reference backend and verified trajectories, not across platforms or libm builds.
-This version is a public release candidate.
-
-## Development and provenance
-
-Run `python -m pip install '.[test]'`, `python -m pytest`, and
-`python -m build`. See `kernel_provenance.json` for source hashes and
-`src/matro/_newuoa/provenance.json` for translated routine provenance.
-MATRO code retains the root MIT license. The translated PDFO kernel and bundled
-reference source retain their BSD-3-Clause license in
-`src/matro/_newuoa/LICENSE.txt`; it is included in distributions.
-No claim is made that the former fully-quadratic/criticality theorem directly
-applies to the official-core maintenance rules.
+The source distribution includes examples, tests, and the PDFO 2.2.0 reference routines. From its root, install the test dependencies with `python -m pip install ".[test]"` and run `python -m pytest tests`.

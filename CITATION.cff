@@ -10,12 +10,10 @@ authors:
     given-names: Ya-Xiang
   - family-names: Zhang
     given-names: Li
-version: 0.2.0
-date-released: 2026-12-07
-url: "https://github.com/huwei-research/matro_software/releases/tag/v0.2.0"
+version: 0.2.1
+date-released: 2026-12-08
+url: "https://github.com/huwei-research/matro_software/releases/tag/v0.2.1"
 repository-code: "https://github.com/huwei-research/matro_software"
 license:
   - MIT
   - BSD-3-Clause
-
-

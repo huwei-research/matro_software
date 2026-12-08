@@ -1,4 +1,4 @@
-"""Public API. The numerical controller and fixed metric settings are unchanged."""
+"""Public interface for unconstrained derivative-free minimization."""
 from __future__ import annotations
 import copy
 import numbers
@@ -7,7 +7,7 @@ from scipy.optimize import OptimizeResult
 from ._solver import solve_python_matro
 from ._newuoa.x87_math import backend, metadata
 
-_MESSAGES = {0: 'Final trust-region resolution reached (not a stationarity certificate).',
+_MESSAGES = {0: 'Final trust-region resolution reached.',
              1: 'Target function value reached.',
              2: 'Trust-region subproblem failed to reduce the model.',
              3: 'Maximum number of function evaluations reached.',

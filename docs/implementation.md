@@ -1,12 +1,6 @@
 # MATRO implementation
 
-This document specifies the local release candidate
-`matro-official-python-fullq-001`, exposed by `matro.minimize`. It complements
-the [algorithm description](algorithm.md) and [solver contract](../SOLVER.md).
-The installed solver uses the scalar Python translation of the maintained
-PDFO 2.2.0 NEWUOA core with complete quadratic interpolation. It requires
-NumPy and SciPy; optimization does not load PDFO, compile Fortran, or call
-an external optimizer.
+The `matro.minimize` solver uses full quadratic interpolation in a scalar Python translation of the PDFO 2.2.0 NEWUOA core. Its algorithm identifier is `matro-official-python-fullq-001`. See the [algorithm description](algorithm.md) and [solver guide](../SOLVER.md).
 
 ## Fixed algorithm and source map
 
@@ -36,7 +30,7 @@ at most once for each function-evaluation count. A numerically identity
 target retains the current metric. The same applies to a negligible update
 or a failed transport check. After a rejected proposal, another strict
 improvement is required before a later proposal. The metric settings above
-are fixed in the candidate; the public API exposes the initial point,
+are fixed. The public API exposes the initial point,
 radii, evaluation budget, mode, and arithmetic backend.
 
 | Operation | Source |
@@ -311,13 +305,4 @@ machine bytes and hash are available from the backend metadata. Exact
 query-sequence comparisons use this recorded arithmetic environment;
 the portable backend records `bitwise_reference_parity=False`.
 
-The retained [reference sources](../src/matro/_newuoa/reference_source),
-[source map](../src/matro/_newuoa/source_map.json),
-[provenance manifest](../src/matro/_newuoa/provenance.json), and
-[kernel documentation](../src/matro/_newuoa/README.md) identify the scalar
-translation. The `release_files` entries in
-[`kernel_provenance.json`](../kernel_provenance.json) give the hashes of
-the installed candidate; the inner provenance manifest records the earlier
-translation before namespace and backend integration. The translated kernel retains its
-[BSD-3-Clause license](../src/matro/_newuoa/LICENSE.txt). General API and
-release instructions are in [SOLVER.md](../SOLVER.md).
+The [kernel documentation](../src/matro/_newuoa/README.md) links the original Fortran routines, the translation map and the license. The [kernel manifest](../kernel_provenance.json) records the SHA-256 hashes of the distributed files. The [numerical notes](numerical_notes.md) relate the interpolation factors to the arrays used in the code.

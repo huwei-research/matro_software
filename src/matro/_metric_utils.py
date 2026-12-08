@@ -74,7 +74,7 @@ def cap_metric_condition(
 ) -> npt.NDArray[np.float64]:
     """Cap the SPD spectrum by clipping its top or raising its bottom.
 
-    The default preserves the historical high-end clipping rule. The two
+    The default clips the largest eigenvalues. The two
     rules share a conditioning bound but generally produce different shapes.
     A cap of one produces a scalar matrix, hence identity after normalization.
     """

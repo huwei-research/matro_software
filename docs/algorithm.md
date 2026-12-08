@@ -23,15 +23,6 @@ values. It transforms the polynomial, reconstructs the full quadratic
 interpolation geometry, and jointly commits state only after all preparation
 checks have succeeded. Source-model relative interpolation residual above 1e-7
 or unacceptable transport conditioning causes rejection of the metric proposal.
-This does not restart NEWUOA or buy pilot samples.
+The solver reuses the sampled values after changing coordinates.
 
-Sphere mode bypasses this controller's changes, preserving the original scalar
-operations. Exact reference arithmetic is platform-specific as described in
-[SOLVER.md](../SOLVER.md). Complete interpolation algebra alone does not establish uniform
-poisedness or the earlier MATRO fully-quadratic/criticality assumptions.
-
-Implementation correspondence: `_controller.py` selects/commits the metric;
-`_metric.py` and `_metric_utils.py` form and clip SPD matrices; `_transport.py`
-changes polynomial/interpolation coordinates; `_newuoa/generated.py` contains the
-translated official numerical routines; `_api.py` validates the public API and
-reports the best finite observation and paid-query history.
+In spherical mode the solver uses the original NEWUOA geometry and radius rules. The implementation stops at its final radius or evaluation limit. The evaluation bound in the paper assumes a criticality test and uniform model accuracy. See the [implementation guide](implementation.md) for the radius updates and numerical checks.

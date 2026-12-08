@@ -1,6 +1,6 @@
 # Computational materials
 
-The [v0.2.0 source release](https://github.com/huwei-research/matro_software/releases/tag/v0.2.0) reproduces Tables 1–2 and Figures 1–9 in manuscript v19.0 of
+The [v0.2.1 source release](https://github.com/huwei-research/matro_software/releases/tag/v0.2.1) reproduces Tables 1–2 and Figures 1–9 in manuscript v19.0 of
 *Metric-Aware Trust Regions for Derivative-Free Optimization with Full
 Quadratic Interpolation*, by Wei Hu, Pengcheng Xie, Ya-Xiang Yuan and Li Zhang.
 

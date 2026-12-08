@@ -2,9 +2,7 @@
 
 Run `python -X utf8 analyze_statistics.py` from this directory. The program
 uses the Python 3.10+ standard library and the published records in this
-directory and `../data/`. It ran with a peak working set of about 61 MB on
-Windows with Python 3.13.5. All statistical inputs and outputs together
-occupy less than 0.5 MB in this directory.
+directory and `../data/`.
 
 `table_paired_summary.tex` contains the success rates and mean normalized
 capped counts in Table 1, grouped by target. All 2940 instance–start pairs

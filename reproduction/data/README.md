@@ -41,7 +41,5 @@ and the metric-transport diagnostics accompany these plot inputs.
 Run `python -X utf8 verify_data.py` in this directory. It checks the benchmark
 dimensions, matched starts and budgets, success counts, diagnostic summaries
 and the data files listed in `input_hashes.json`. The compressed CSV inputs
-can be read row by row with Python's standard library. The compact plot
-inputs occupy about 5.4 MB, and the largest input file is 1.2 MB. Both figures
-use decimal units. See [the reproduction instructions](../README.md) for
+can be read row by row with Python's standard library. See [the reproduction instructions](../README.md) for
 the manuscript tables and figure PDFs.

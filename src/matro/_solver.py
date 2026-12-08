@@ -1,10 +1,4 @@
-"""Local Python MATRO on the pinned official NEWUOA control flow.
-
-The optimizer does not load PDFO or an official NEWUOA DLL. The translated
-core preserves scalar evaluation order and uses a documented local CPU math
-compatibility layer where needed to reproduce the reference build.
-The original frozen MATROMainlineSolver remains a distinct algorithm.
-"""
+"""Run full-interpolation NEWUOA with spherical or Hessian-derived trust regions."""
 from __future__ import annotations
 
 from matro._controller import solve_official_matro

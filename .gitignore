@@ -9,7 +9,3 @@ outputs/
 reproduction/output/
 reproduction/figures/*.pdf
 reproduction/figures/*.png
-
-/codes/
-
-/.github/workflows/solver.yml

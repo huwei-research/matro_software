@@ -1,9 +1,4 @@
-"""Research candidate: PDFO's full-q NEWUOA core with coherent metric transport.
-
-The frozen MATROMainlineSolver is unchanged. This candidate inherits the
-official center, radius, geometry and subproblem decisions; it does not claim
-the old MATRO criticality/fully-quadratic convergence theorem unchanged.
-"""
+"""Update the trust-region metric and transport the full quadratic NEWUOA model."""
 from __future__ import annotations
 
 import numpy as np
@@ -161,7 +156,7 @@ def solve_official_matro(fun, x0, *, native, mode="adaptive", max_eval=3000,
         specification=dict(npt=q,rhobeg=rhobeg,rhoend=rhoend,max_eval=max_eval,
             metric_options=METRIC_OPTIONS,relative_clip=.5,
             metric_trigger="initial full model then strictly improved best at TR boundary",
-            geometry="official NEWUOA; full-q algebra is not the old MATRO FQ quality predicate",
+            geometry="NEWUOA geometry with full quadratic interpolation",
             state_transport="preserve physical paid points and signed model; no restart or pilot",
             source_residual_limit=1e-7,transport_condition_limit=1e10,
             stationary_certificate=False))

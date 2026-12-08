@@ -1,9 +1,6 @@
 # Benchmark statistics and reference-value analysis
 
-The main manuscript contains the solver comparison on 147 instances and its
-mechanism experiments. This document gives the detailed benchmark distribution,
-objective-level aggregation, and reference-value calculations used to check those
-results. It is a reproducibility document; no separate supplementary PDF is needed.
+The following tables describe the benchmark distribution, the results with equal weight per objective, and sensitivity to the choice of reference value.
 
 ## Benchmark distribution
 
